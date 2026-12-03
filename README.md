@@ -1,77 +1,32 @@
-# Grok Bot 多开工具
-
-跨平台桌面程序（PySide6）：用两栏布局管理多个账号，每个账号使用独立的浏览器配置，互不串号。
-
-## 功能特性
-
-- 左侧管理账号：添加、重命名、删除。
-- 右侧查看状态、启动 / 停止实例、打开配置目录、填写备注。
-- 每个账号对应独立的 Edge / Chrome / Chromium 用户数据目录（`profiles/<账号>/`）。
-- 关闭启动器不会结束已启动的浏览器。账号列表保存在 `accounts.json`。
-
-## 技术栈
-
-- Python 3.10+
-- PySide6
-- Windows 优先 Edge，其次 Chrome；Linux 需 Chrome / Chromium
-
-## 从源码运行
-
-源码在仓库根目录（`main.py`、`requirements.txt`、`run.bat`、`run.sh`）。
-
-Windows：双击 `run.bat`（首次会创建虚拟环境并安装依赖）。
-
-Linux：
-
-```bash
-chmod +x run.sh
-./run.sh
-```
-
-或手动：
-
-```bash
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-.venv/bin/python main.py
-```
-
-删除账号不会自动删除 `profiles` 下的配置文件夹。
-
-## 贡献
-
-欢迎通过 Issue 和 Pull Request 参与，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。安全问题请按 [SECURITY.md](SECURITY.md) 私下报告。参与时请遵守 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。
-
-## 许可证
-
-本仓库尚未附带 LICENSE 文件，许可证未指定。
-
----
-
-## English
-
 # GrokBot MultiOpen
 
-A cross-platform PySide6 desktop app for managing multiple accounts in a two-pane layout. Each account gets its own browser profile so sessions stay isolated.
+**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md)
+
+A cross-platform PySide6 desktop app for managing multiple accounts, each with an isolated browser profile.
+
+GrokBot MultiOpen uses a two-pane layout: the left pane manages accounts, and the right pane shows status and actions. Each account gets its own Edge / Chrome / Chromium user-data directory under `profiles/<account>/` so sessions stay isolated.
+
+## Screenshots
+
+This repository does not yet include real product screenshots, and no official UI capture was available when this document was written. This section is a placeholder so screenshots can be added when they exist. Please do not treat icons, badges, or generated mockups as product screenshots.
 
 ## Features
 
 - Left pane: add, rename, and delete accounts.
 - Right pane: status, start / stop instances, open the profile folder, and notes.
-- Each account uses a separate Edge / Chrome / Chromium user-data directory (`profiles/<account>/`).
+- Each account uses a separate browser user-data directory (`profiles/<account>/`).
 - Closing the launcher does not quit browsers that are already running. Accounts are stored in `accounts.json`.
+- Deleting an account does not automatically remove its folder under `profiles`.
 
-## Tech stack
+## Requirements
 
-- Python 3.10+
-- PySide6
-- Windows 优先 Edge，其次 Chrome；Linux 需 Chrome / Chromium
+Python 3.10+ and PySide6. On Windows the app prefers Microsoft Edge, then Chrome. On Linux you need Chrome or Chromium.
 
-## Getting started
+## Installation
 
 Source files are at the repository root (`main.py`, `requirements.txt`, `run.bat`, `run.sh`).
 
-Windows: double-click `run.bat` (it creates a venv and installs dependencies on first run).
+Windows: double-click `run.bat` (it creates a virtual environment and installs dependencies on first run).
 
 Linux:
 
@@ -88,12 +43,19 @@ python3 -m venv .venv
 .venv/bin/python main.py
 ```
 
-Deleting an account does not automatically remove its folder under `profiles`.
+## Tech stack
+
+- Python 3.10+
+- PySide6
 
 ## Contributing
 
-Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Please report vulnerabilities privately via [SECURITY.md](SECURITY.md). This project follows [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Please report security issues privately as described in [SECURITY.md](SECURITY.md), and follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) when participating.
+
+## Security
+
+Please report vulnerabilities privately via [GitHub Security Advisories](https://github.com/gatesenman/grokbot-multiopen/security/advisories/new). Do not open public issues for security reports. See [SECURITY.md](SECURITY.md).
 
 ## License
 
-No LICENSE file is included in this repository; the license is unspecified.
+This project is licensed under the MIT license. See the [LICENSE](LICENSE) file for details.

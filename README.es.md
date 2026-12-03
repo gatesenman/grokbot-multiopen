@@ -1,0 +1,57 @@
+# GrokBot MultiOpen
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md)
+
+Una aplicación de escritorio PySide6 multiplataforma para gestionar varias cuentas, cada una con un perfil de navegador aislado.
+
+GrokBot MultiOpen usa un diseño de dos paneles: el izquierdo gestiona las cuentas y el derecho muestra el estado y las acciones. Cada cuenta tiene su propio directorio de datos de usuario de Edge / Chrome / Chromium bajo `profiles/<account>/` para que las sesiones permanezcan aisladas.
+
+## Capturas de pantalla
+
+Este repositorio aún no incluye capturas reales del producto, y no hubo una captura oficial de la interfaz al redactar este documento. Esta sección es un marcador de posición para cuando existan capturas reales. No trate iconos, insignias ni maquetas generadas como capturas del producto.
+
+## Funciones
+
+- Panel izquierdo: añadir, renombrar y eliminar cuentas.
+- Panel derecho: estado, iniciar o detener instancias, abrir la carpeta del perfil y notas.
+- Cada cuenta usa un directorio de datos de usuario del navegador separado (`profiles/<account>/`).
+- Cerrar el lanzador no cierra los navegadores que ya estén en ejecución. Las cuentas se guardan en `accounts.json`.
+- Eliminar una cuenta no borra automáticamente su carpeta bajo `profiles`.
+
+## Requisitos
+
+Python 3.10+ y PySide6. En Windows la aplicación prefiere Microsoft Edge, luego Chrome. En Linux necesita Chrome o Chromium.
+
+## Instalación
+
+Los archivos de código están en la raíz del repositorio (`main.py`, `requirements.txt`, `run.bat`, `run.sh`).
+
+Windows: haga doble clic en `run.bat` (crea un entorno virtual e instala dependencias en la primera ejecución).
+
+Linux:
+
+```bash
+chmod +x run.sh
+./run.sh
+```
+
+O manualmente:
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python main.py
+```
+
+## Stack tecnológico
+
+- Python 3.10+
+- PySide6
+
+## Contribuir
+
+Se aceptan incidencias y solicitudes de incorporación. Consulte [CONTRIBUTING.md](CONTRIBUTING.md). Si existe [SECURITY.md](SECURITY.md), informe los problemas de seguridad en privado según ese documento, y siga [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) al participar.
+
+## Licencia
+
+Este repositorio no incluye un archivo LICENSE, por lo que la licencia no está especificada.
