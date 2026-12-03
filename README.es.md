@@ -8,7 +8,17 @@ GrokBot MultiOpen usa un diseño de dos paneles: el izquierdo gestiona las cuent
 
 ## Capturas de pantalla
 
-Este repositorio aún no incluye capturas reales del producto, y no hubo una captura oficial de la interfaz al redactar este documento. Esta sección es un marcador de posición para cuando existan capturas reales. No trate iconos, insignias ni maquetas generadas como capturas del producto.
+![Ventana de dos paneles: lista de cuentas vacía y panel de programa](docs/screenshots/01-main.png)
+
+*Ventana de dos paneles: lista de cuentas vacía y panel de programa*
+
+![Cuadro «Añadir cuenta»: introduzca el nombre de la cuenta](docs/screenshots/02-add-account.png)
+
+*Cuadro «Añadir cuenta»: introduzca el nombre de la cuenta*
+
+![Detalle de la cuenta «DemoShot»: estado, directorio de perfil, Iniciar y Detener](docs/screenshots/03-account-detail.png)
+
+*Detalle de la cuenta «DemoShot»: estado, directorio de perfil, Iniciar y Detener*
 
 ## Funciones
 

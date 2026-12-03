@@ -8,7 +8,17 @@ GrokBot MultiOpen uses a two-pane layout: the left pane manages accounts, and th
 
 ## Screenshots
 
-This repository does not yet include real product screenshots, and no official UI capture was available when this document was written. This section is a placeholder so screenshots can be added when they exist. Please do not treat icons, badges, or generated mockups as product screenshots.
+![Two-pane window: empty account list and program panel](docs/screenshots/01-main.png)
+
+*Two-pane window: empty account list and program panel*
+
+![Add account dialog: enter an account name](docs/screenshots/02-add-account.png)
+
+*Add account dialog: enter an account name*
+
+![Account detail for DemoShot: status, profile path, Start and Stop](docs/screenshots/03-account-detail.png)
+
+*Account detail for DemoShot: status, profile path, Start and Stop*
 
 ## Features
 

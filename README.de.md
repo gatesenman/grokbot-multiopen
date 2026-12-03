@@ -8,7 +8,17 @@ GrokBot MultiOpen verwendet eine Zweifeldanordnung: das linke Feld verwaltet Kon
 
 ## Screenshots
 
-Dieses Repository enthält noch keine echten Produkt-Screenshots, und bei der Erstellung dieses Dokuments lag auch kein offizieller UI-Mitschnitt vor. Dieser Abschnitt ist ein Platzhalter und soll ergänzt werden, sobald echte Aufnahmen vorliegen. Icons, Badges oder generierte Mockups sind keine Produkt-Screenshots.
+![Zwei-Bereiche-Fenster: leere Kontoliste und Programmbereich](docs/screenshots/01-main.png)
+
+*Zwei-Bereiche-Fenster: leere Kontoliste und Programmbereich*
+
+![Dialog „Konto hinzufügen“: Kontonamen eingeben](docs/screenshots/02-add-account.png)
+
+*Dialog „Konto hinzufügen“: Kontonamen eingeben*
+
+![Kontodetails zu „DemoShot“: Status, Profildpfad, Starten und Beenden](docs/screenshots/03-account-detail.png)
+
+*Kontodetails zu „DemoShot“: Status, Profildpfad, Starten und Beenden*
 
 ## Funktionen
 

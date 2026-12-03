@@ -8,7 +8,17 @@ GrokBot MultiOpen utilise une disposition à deux volets : le volet gauche gère
 
 ## Captures d'écran
 
-Ce dépôt ne contient pas encore de captures d'écran réelles du produit, et aucune capture officielle de l'interface n'était disponible lors de la rédaction. Cette section est un espace réservé, à compléter lorsque des captures existeront. N'utilisez pas des icônes, badges ou maquettes générées comme captures du produit.
+![Fenêtre à deux volets : liste de comptes vide et panneau programme](docs/screenshots/01-main.png)
+
+*Fenêtre à deux volets : liste de comptes vide et panneau programme*
+
+![Boîte « Ajouter un compte » : saisissez le nom du compte](docs/screenshots/02-add-account.png)
+
+*Boîte « Ajouter un compte » : saisissez le nom du compte*
+
+![Détail du compte « DemoShot » : état, dossier de profil, Démarrer et Arrêter](docs/screenshots/03-account-detail.png)
+
+*Détail du compte « DemoShot » : état, dossier de profil, Démarrer et Arrêter*
 
 ## Fonctionnalités
 
