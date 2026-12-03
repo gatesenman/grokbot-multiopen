@@ -8,7 +8,17 @@ O GrokBot MultiOpen usa um esquema de dois painéis: o esquerdo gere as contas e
 
 ## Capturas de ecrã
 
-Este repositório ainda não inclui capturas de ecrã reais do produto, e não estava disponível nenhuma captura oficial da interface quando este documento foi escrito. Esta secção é um marcador de posição para quando existirem capturas reais. Não trate ícones, crachás ou maquetes geradas como capturas do produto.
+![Janela de dois painéis: lista de contas vazia e painel do programa](docs/screenshots/01-main.png)
+
+*Janela de dois painéis: lista de contas vazia e painel do programa*
+
+![Diálogo «Adicionar conta»: introduza o nome da conta](docs/screenshots/02-add-account.png)
+
+*Diálogo «Adicionar conta»: introduza o nome da conta*
+
+![Detalhe da conta «DemoShot»: estado, pasta de perfil, Iniciar e Parar](docs/screenshots/03-account-detail.png)
+
+*Detalhe da conta «DemoShot»: estado, pasta de perfil, Iniciar e Parar*
 
 ## Funcionalidades
 
